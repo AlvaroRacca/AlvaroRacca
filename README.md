@@ -31,7 +31,7 @@ Algunas piezas que resolví en el camino:
 
 ## En el Gobierno de Santa Fe
 
-Trabajo en equipo sobre una plataforma de trámites en línea y los sistemas internos con los que se gestionan. Encabecé su migración de una sola aplicación a un portal y una API separados, hoy en producción.
+Trabajo en el Servicio de Catastro e Información Territorial (SCIT), en equipo, sobre una plataforma de trámites catastrales en línea y los sistemas internos con los que se gestionan. Encabecé su migración de una sola aplicación a un portal y una API separados, desarrollé un trámite completo, digitalicé un formulario y el cierre de trámites, y armé el plan para migrar dos sistemas heredados.
 
 ## Stack
 
