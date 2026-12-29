@@ -1,81 +1,43 @@
-# 👋 ¡Hola! Soy Álvaro Racca
+# Álvaro Racca
 
-💻 **Desarrollador Backend** especializado en **Symfony** y **PHP 8**, con foco en sistemas institucionales: gestión académica, identidad centralizada (SSO) e integración entre plataformas.
-🏛 Trabajo en el **Gobierno de la Provincia de Santa Fe** y en el **Instituto de Estudios Superiores (IES)**, donde diseño y mantengo el ecosistema de sistemas del instituto.
+Desarrollador backend en sector público y educación: Gobierno de la Provincia de Santa Fe e IES Santa Fe, Argentina.<br>
+Construyo sistemas institucionales con PHP y Symfony.
 
----
+## Sistemas en producción
 
-### 🧰 Stack
+Código privado, institucional. Los tres funcionan conectados en el IES Santa Fe, instituto de educación superior.
 
-| Área | Tecnologías |
-|---|---|
-| **Backend** | PHP 8.4, Symfony 7.4 / 6.4, Doctrine ORM, APIs REST |
-| **Identidad** | OAuth 2.0, OpenID Connect, PKCE, JWT (RS256) |
-| **Bases de datos** | MariaDB / MySQL, PostgreSQL |
-| **Frontend** | Twig, Bootstrap 5, JavaScript, Stimulus |
-| **Infraestructura** | Linux, cPanel/WHM, Docker, cron |
-| **Calidad** | PHPUnit, Git, GitHub, GitLab |
-| **Plataformas** | Moodle (plugins propios) |
+| Sistema | Qué resuelve | Hoy |
+|---|---|---|
+| **Gestión académica** | La vida académica completa, de la inscripción al egreso. Reemplazó al sistema anterior, con migración de datos incluida. | Más de 900 usuarios activos, 8 carreras y 170.000 registros académicos |
+| **ies-connect** | Una sola cuenta para todos los sistemas, con OAuth 2.0 y OpenID Connect. | Más de 900 cuentas activas |
+| **Campus virtual** | Moodle con plugins propios: crea los cursos y matricula según los datos de gestión. | Más de 470 cursos y 7.000 matrículas |
 
----
+```mermaid
+flowchart LR
+    ID["ies-connect<br>una sola cuenta"]
+    G["Gestión académica"]
+    C["Campus virtual"]
+    ID -->|inicio de sesión| G
+    ID -->|inicio de sesión| C
+    G -->|cursos y matrículas| C
+```
 
-### 🎯 Lo que hago
-- **Sistemas de punta a punta:** relevamiento con los usuarios, diseño, desarrollo, despliegue y soporte en producción.
-- **Modernización de sistemas legacy:** migración de datos y procesos de sistemas viejos a Symfony, sin cortar el servicio.
-- **Identidad centralizada:** un solo login (SSO) para varias plataformas con OpenID Connect.
-- **Integración entre sistemas:** sincronización de usuarios, matrículas y datos entre gestión, identidad y aula virtual.
-- **Automatización:** avisos por mail, tareas programadas, reportes PDF y lectura automática de planillas escaneadas.
-- **Calidad:** código mantenible y sin duplicación, cubierto con cientos de tests automatizados.
-- **Desarrollo asistido por IA:** uso de agentes de IA (Claude Code) para acelerar desarrollo, revisión y pruebas.
+Algunas piezas que resolví en el camino:
 
----
+- Un lector de planillas en papel que corre en el navegador: reconoce notas y asistencias marcadas a mano y separa las dudosas para que las revise una persona.
+- El pase de año de todas las carreras en una sola operación, con control de correlativas y egresos.
+- Más de 900 tests automatizados que cuidan las reglas académicas.
 
-### 🚀 Proyectos destacados
+## Stack
 
-**🎓 Ecosistema IES Santa Fe** — *diseño, desarrollo y operación* (repos privados)
-- **SistemaGestión IES** — Gestión académica completa: inscripciones, cursadas, asistencia por hora, mesas de examen, actas, correlativas, documentación del alumno y reportes en PDF. Hojas de notas y asistencia **imprimibles y escaneables**: se marcan a mano, se escanean en lote y el sistema las lee y carga. Avisos automáticos por mail y migración completa desde el sistema anterior.
-- **ies-connect** — Servidor de identidad **OpenID Connect / OAuth 2.0** (PKCE, tokens firmados RS256). Un solo usuario y contraseña para todos los sistemas del instituto.
-- **Moodle 2026** — Moodle 5.3 con plugins propios: login por SSO contra ies-connect y **matriculación automática** de alumnos y docentes desde SistemaGestión.
+- **Backend:** PHP 8.4, Symfony 7.4 y 6.4, Doctrine ORM, APIs REST
+- **Identidad:** OAuth 2.0, OpenID Connect
+- **Datos:** MariaDB, MySQL, PostgreSQL
+- **Frontend:** Twig, Bootstrap 5, JavaScript
+- **Plataformas:** Moodle (plugins y tema propios)
+- **Herramientas:** Docker, Linux, Git, PHPUnit, Claude Code
 
----
+## Contacto
 
-### 💼 Experiencia profesional
-
-**Gobierno de la Provincia de Santa Fe** — *Desarrollador Back-End*
-📅 Nov 2024 – Presente
-- Migración de sistemas PHP legacy y versiones antiguas de Symfony hacia **Symfony 6.4**.
-- Desarrollo y mantenimiento de **microservicios y APIs REST**.
-- Implementación de **contenedores Docker**.
-- Integración de sistemas internos y portales ciudadanos.
-
-**Stack:** Symfony 6.4, PHP 8, MySQL/PostgreSQL, Docker, GitLab, APIs REST.
-
----
-
-**Instituto de Estudios Superiores (IES)** — *Analista Funcional, Desarrollador y Administrador de Sistemas*
-📅 Abr 2023 – Presente
-- Diseño y desarrollo del ecosistema de sistemas del instituto: gestión académica, identidad centralizada y aula virtual.
-- Migración de datos y procesos desde el sistema académico anterior.
-- Relevamiento de requerimientos con Secretaría, Coordinación y docentes, y diseño de las soluciones.
-- Administración de servidores Linux (cPanel), bases MariaDB/MySQL, tareas programadas y despliegues.
-
-**Stack:** PHP 8.4, Symfony 7.4, MariaDB, Moodle, OIDC, Twig, Bootstrap, Linux.
-
----
-
-### 🎓 Formación académica
-
-**Instituto de Estudios Superiores (IES)**
-📘 *Técnico Superior en Desarrollo de Software*
-📅 Mar 2021 – Nov 2023
-
----
-
-### 📫 Contacto
-- 🌐 [LinkedIn – Álvaro Racca](https://www.linkedin.com/in/alvaro-racca/)
-- 📧 alvaroracca@gmail.com
-- 📍 Santa Fe, Argentina
-
----
-
-⭐️ *Me apasiona construir sistemas que simplifiquen el trabajo real de las personas que los usan.*
+[LinkedIn](https://www.linkedin.com/in/alvaro-racca/) · [alvaroracca@gmail.com](mailto:alvaroracca@gmail.com)
