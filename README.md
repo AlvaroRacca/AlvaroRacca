@@ -9,15 +9,15 @@ Código privado, institucional. Los tres funcionan conectados en el IES Santa Fe
 
 | Sistema | Qué resuelve | Hoy |
 |---|---|---|
-| **Gestión académica** | La vida académica completa, de la inscripción al egreso. Reemplazó al sistema anterior, con migración de datos incluida. | Más de 900 usuarios activos, 8 carreras y 170.000 registros académicos |
-| **ies-connect** | Una sola cuenta para todos los sistemas, con OAuth 2.0 y OpenID Connect. | Más de 900 cuentas activas |
-| **Campus virtual** | Moodle con plugins propios: crea los cursos y matricula según los datos de gestión. | Más de 470 cursos y 7.000 matrículas |
+| **Gestión académica** | La vida académica completa, de la inscripción al egreso. Reemplazó al sistema anterior, con migración de datos incluida. | Más de 900 usuarios, 8 carreras y 170.000 registros académicos |
+| **IES Connect** | Una sola cuenta y un menú para entrar a todos los sistemas, con OAuth 2.0 y OpenID Connect. | Más de 900 cuentas activas |
+| **Moodle IES** | Aulas virtuales sobre Moodle, con plugins propios: crea los cursos y matricula según los datos de gestión. | Más de 470 cursos y 7.000 matrículas |
 
 ```mermaid
 flowchart LR
-    ID["ies-connect<br>una sola cuenta"]
+    ID["IES Connect<br>una sola cuenta"]
     G["Gestión académica"]
-    C["Campus virtual"]
+    C["Moodle IES"]
     ID -->|inicio de sesión| G
     ID -->|inicio de sesión| C
     G -->|cursos y matrículas| C
