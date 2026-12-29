@@ -29,11 +29,15 @@ Algunas piezas que resolví en el camino:
 - El pase de año de todas las carreras en una sola operación, con control de correlativas y egresos.
 - Más de 900 tests automatizados que cuidan las reglas académicas.
 
+## En el Gobierno de Santa Fe
+
+Trabajo en equipo sobre una plataforma de trámites en línea y los sistemas internos con los que se gestionan. Encabecé su migración de una sola aplicación a un portal y una API separados, hoy en producción.
+
 ## Stack
 
-- **Backend:** PHP 8.4, Symfony 7.4 y 6.4, Doctrine ORM, APIs REST
+- **Backend:** PHP 8.4 y 8.1, Symfony 7.4 y 6.4, Doctrine ORM, APIs REST
 - **Identidad:** OAuth 2.0, OpenID Connect
-- **Datos:** MariaDB, MySQL, PostgreSQL
+- **Datos:** MariaDB, MySQL, PostgreSQL, Oracle
 - **Frontend:** Twig, Bootstrap 5, JavaScript
 - **Plataformas:** Moodle (plugins y tema propios)
 - **Herramientas:** Docker, Linux, Git, PHPUnit, Claude Code
